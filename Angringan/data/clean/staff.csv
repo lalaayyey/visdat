@@ -1,0 +1,13 @@
+staff_id,staff_name,branch_id,role,employment_status
+01S01,Intan Pratama,BR001,Kasir,Aktif
+01S02,Ayu Ananda,BR001,Peracik Minuman,Aktif
+01S03,Fajar Putri,BR001,Pramusaji,Aktif
+01S04,Nadia Putri,BR001,Juru Masak,Aktif
+02S01,Yoga Pratama,BR002,Kasir,Aktif
+02S02,Intan Ananda,BR002,Peracik Minuman,Aktif
+02S03,Salsa Pratama,BR002,Pramusaji,Aktif
+02S04,Arif Lestari,BR002,Juru Masak,Aktif
+03S01,Ayu Pratama,BR003,Kasir,Aktif
+03S02,Rizky Putri,BR003,Peracik Minuman,Aktif
+03S03,Nadia Ramadhan,BR003,Pramusaji,Aktif
+03S04,Arif Pratama,BR003,Juru Masak,Aktif

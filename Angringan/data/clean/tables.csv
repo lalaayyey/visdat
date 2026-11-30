@@ -1,0 +1,26 @@
+table_id,branch_id,table_type,seat_capacity,table_status
+BR001-T01,BR001,Bar,4,Aktif
+BR001-T02,BR001,Meja biasa,4,Aktif
+BR001-T03,BR001,lesehan,6,Aktif
+BR001-T04,BR001,Meja biasa,4,Aktif
+BR001-T05,BR001,Bar,4,Aktif
+BR001-T06,BR001,lesehan,6,Aktif
+BR001-T07,BR001,Bar,4,Aktif
+BR001-T08,BR001,Meja biasa,4,Aktif
+BR002-T01,BR002,Bar,4,Aktif
+BR002-T02,BR002,Meja biasa,4,Aktif
+BR002-T03,BR002,lesehan,6,Aktif
+BR002-T04,BR002,Meja biasa,4,Aktif
+BR002-T05,BR002,Bar,4,Aktif
+BR002-T06,BR002,lesehan,6,Aktif
+BR002-T07,BR002,Bar,4,Aktif
+BR002-T08,BR002,Meja biasa,4,Aktif
+BR002-T09,BR002,lesehan,6,Aktif
+BR002-T10,BR002,Meja biasa,4,Aktif
+BR003-T01,BR003,Bar,4,Aktif
+BR003-T02,BR003,Meja biasa,4,Aktif
+BR003-T03,BR003,lesehan,6,Aktif
+BR003-T04,BR003,Meja biasa,4,Aktif
+BR003-T05,BR003,Bar,4,Aktif
+BR003-T06,BR003,lesehan,6,Aktif
+BR003-T07,BR003,Bar,4,Aktif

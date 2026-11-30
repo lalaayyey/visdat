@@ -1,0 +1,23 @@
+menu_id,menu_name,category,selling_price,food_cost,gross_profit_per_item,gross_margin_pct
+MN001,Nasi Kucing Teri,Makanan,8000,3200,4800,60.0
+MN002,Nasi Kucing Sambal,Makanan,7000,2700,4300,61.43
+MN003,Nasi Bakar Ayam,Makanan,15000,7200,7800,52.0
+MN004,Sate Usus,Sate,4000,1700,2300,57.5
+MN005,Sate Telur Puyuh,Sate,5000,2400,2600,52.0
+MN006,Sate Kulit,Sate,5000,2200,2800,56.0
+MN007,Sate Ati Ampela,Sate,5000,2300,2700,54.0
+MN008,Tempe Bacem,Gorengan & Lauk,3000,1100,1900,63.33
+MN009,Tahu Bacem,Gorengan & Lauk,3000,1000,2000,66.67
+MN010,Bakwan Jagung,Gorengan & Lauk,4000,1800,2200,55.0
+MN011,Pisang Bakar Cokelat,Camilan,10000,4500,5500,55.0
+MN012,Roti Bakar,Camilan,10000,4300,5700,57.0
+MN013,Wedang Jahe,Minuman,7000,2200,4800,68.57
+MN014,Teh Kampul,Minuman,6000,1600,4400,73.33
+MN015,Kopi Joss,Minuman,10000,3500,6500,65.0
+MN016,Kopi Susu Gula Aren,Minuman,12000,4800,7200,60.0
+MN017,Susu Jahe,Minuman,9000,3200,5800,64.44
+MN018,Es Teh Manis,Minuman,5000,1300,3700,74.0
+MN019,Jeruk Peras,Minuman,7000,2200,4800,68.57
+MN020,Mie Dok-Dok,Makanan,14000,6500,7500,53.57
+MN021,Sate Bakso,Sate,4000,1800,2200,55.0
+MN022,Singkong Goreng,Camilan,7000,2800,4200,60.0

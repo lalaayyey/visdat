@@ -1,0 +1,4 @@
+branch_id,branch_name,city,district,latitude,longitude,capacity_seats,opening_time,closing_time
+BR001,Angkringan Senja - Limau Manis,Padang,Pauh,-0.9148,100.4593,32,16:00,00:00
+BR002,Angkringan Senja - Khatib Sulaiman,Padang,Padang Utara,-0.9087,100.3608,40,16:00,01:00
+BR003,Angkringan Senja - Andalas,Padang,Padang Timur,-0.9475,100.383,28,17:00,00:00

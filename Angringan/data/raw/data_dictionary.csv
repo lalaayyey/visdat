@@ -1,0 +1,21 @@
+﻿file,column,data_type,measurement_scale,description
+orders.csv,order_id,string,Nominal,ID unik pesanan
+orders.csv,order_datetime,datetime,Interval,Waktu pesanan dibuat
+orders.csv,branch_id,string,Nominal,Cabang tempat pesanan dibuat
+orders.csv,channel,category,Nominal,"Dine-in, Takeaway, atau Delivery"
+orders.csv,order_status,category,Nominal,Status pesanan
+orders.csv,preparation_time_min,integer,Rasio,Durasi persiapan dalam menit
+orders.csv,total_amount,integer,Rasio,Total pembayaran setelah diskon
+order_items.csv,order_id,string,Nominal,ID pesanan induk
+order_items.csv,menu_id,string,Nominal,ID menu yang dipesan
+order_items.csv,quantity,integer,Rasio,Jumlah porsi/item
+order_items.csv,line_total,integer,Rasio,Total harga per baris item
+menu.csv,menu_name,string,Nominal,Nama menu
+menu.csv,category,category,Nominal,Kategori menu
+menu.csv,selling_price,integer,Rasio,Harga jual per item (rupiah)
+menu.csv,food_cost,integer,Rasio,Biaya bahan per item (rupiah)
+branches.csv,latitude / longitude,float,Rasio,Koordinat cabang untuk peta
+inventory.csv,current_stock,float,Rasio,Stok bahan saat snapshot
+inventory.csv,stock_status,category,Ordinal,"Status aman, menipis, atau kritis"
+feedback.csv,rating,integer,Ordinal,Rating pelanggan 1 sampai 5
+feedback.csv,review_text,string,Nominal,Komentar pelanggan
